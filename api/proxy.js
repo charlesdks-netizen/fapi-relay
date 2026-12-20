@@ -1,6 +1,7 @@
 const ALLOWED = new Set([
   "/futures/data/openInterestHist",
   "/fapi/v1/fundingRate",
+  "/fapi/v1/openInterest",
 ]);
 
 module.exports = async function handler(req, res) {
